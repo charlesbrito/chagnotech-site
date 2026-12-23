@@ -8,14 +8,13 @@ export function HeroSection() {
       {/* Logo CT - lado direito */}
       <div className="pointer-events-none absolute top-[45%] right-[3%] hidden w-[36%] max-w-107.5 -translate-y-1/2 lg:block">
         <img
-          src="/logos/logotipo_hero.png"
+          src={`${import.meta.env.BASE_URL}logos/logotipo_hero.png`}
           alt="CT - ChagnoTech"
           className="h-auto w-full object-contain"
         />
       </div>
 
       <div className="relative z-10 mx-auto w-[calc(100%-2.5rem)] max-w-7xl pt-20 sm:w-[calc(100%-4rem)] md:pt-20">
-
         {/* Título principal */}
         <h1
           className="

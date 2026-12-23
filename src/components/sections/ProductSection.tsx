@@ -30,7 +30,7 @@ function ProductVisual() {
       {/* Imagem do produto */}
       <div className="my-5 flex aspect-video w-full items-center justify-center overflow-hidden bg-neutral-900">
         <img
-          src="/logos/chagno_analytics.png"
+          src={`${import.meta.env.BASE_URL}logos/chagno_analytics.png`}
           alt="ChagnoAnalytics: plataforma de visualização geográfica de obras, contratos e infraestrutura municipal"
           className="
             block h-full w-full
